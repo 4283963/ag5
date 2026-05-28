@@ -1,0 +1,38 @@
+[
+  {
+    "sample_id": "VEG-001",
+    "instrument_id": "SPEC-B02",
+    "timestamp": "2024-05-20T08:30:00",
+    "wavelength_absorbance": {
+      "245": 0.14,
+      "280": 0.22,
+      "320": 0.17,
+      "450": 0.41,
+      "550": 0.30
+    }
+  },
+  {
+    "sample_id": "VEG-002",
+    "instrument_id": "SPEC-B02",
+    "timestamp": "2024-05-20T08:30:00",
+    "wavelength_absorbance": {
+      "245": 0.57,
+      "280": 0.64,
+      "320": 0.60,
+      "450": 0.73,
+      "550": 0.67
+    }
+  },
+  {
+    "sample_id": "VEG-003",
+    "instrument_id": "SPEC-B02",
+    "timestamp": "2024-05-20T10:00:00",
+    "wavelength_absorbance": {
+      "245": 0.92,
+      "280": 0.98,
+      "320": 0.95,
+      "450": 1.05,
+      "550": 1.02
+    }
+  }
+]

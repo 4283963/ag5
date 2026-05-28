@@ -1,0 +1,5 @@
+sample_id,instrument_id,timestamp,wavelength1,absorbance1,wavelength2,absorbance2,wavelength3,absorbance3,wavelength4,absorbance4,wavelength5,absorbance5
+VEG-001,SPEC-C03,2024-05-20 08:30:00,245,0.16,280,0.24,320,0.19,450,0.43,550,0.32
+VEG-002,SPEC-C03,2024-05-20 08:30:00,245,0.56,280,0.63,320,0.59,450,0.72,550,0.66
+VEG-003,SPEC-C03,2024-05-20 10:00:00,245,0.91,280,0.97,320,0.94,450,1.04,550,1.01
+VEG-001,SPEC-C03,2024-05-20 09:30:00,245,0.18,280,0.26,320,0.21,450,0.46,550,0.34
